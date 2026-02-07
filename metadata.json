@@ -1,0 +1,5 @@
+{
+  "name": "Chronos Notes",
+  "description": "A modern, date-centric note-taking application featuring local storage persistence, calendar views, and tag organization.",
+  "requestFramePermissions": []
+}
